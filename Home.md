@@ -3,7 +3,8 @@ Cryptocurrency Market Indexer is a personal project of mine to index coins using
 
 The project started to keep historical records of market data so it could be privately observed, rather than relying 100 percent on a third-party (minus CG's API). I feel it's very important people are able to study market data and play around with a simple simulator without too many eyeballs. 
 
-This Wiki will serve as a notes. 
+## Links
+* [Adding/Removing coins](https://github.com/snick512/cryptomarketindexer/wiki/Portfolio)
 
 ## If you find an inactive coin
 Initially I was able to remove around 1,200 or so "inactive" coins from coinlist.sql. That's not going to be the end of that - So if you do find any dead coins, use the Issues tracker to report them. 
