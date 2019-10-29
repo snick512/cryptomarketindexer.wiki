@@ -6,13 +6,16 @@ By default, CMI usually ships with 30-odd coins enabled. You can search and enab
 
 ***Search a coin***
 To search a coin to enable, focus your attention to the top right and enter in the name of the coin. 
+
 ![Coin Search](https://urcpu.com/~snick/coinsearch1.png)
 
 Select the desired coin from the returned results and you should get dedicated page.
+
 ![Coin Search](https://urcpu.com/~snick/coinsearch2.png)
 
 ***Enabling***
 From here, you should be able to hit "Enable" 
+
 ![Coin Search](https://urcpu.com/~snick/enable.png)
 
 ***Final index***
