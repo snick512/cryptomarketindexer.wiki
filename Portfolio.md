@@ -2,7 +2,7 @@
 Even though basic, Cryptocurrency Market Indexer has a portfolio manager. With "Reset Sim" you can set all active coins to 1,000 coins and have $10,000 in cash (at last indexed price). From there you can buy/sell one share at a time or use the Management feature to specify the amount traded. 
 
 ### Enabling a new coin
-By default, CMI usually ships with 30-odd coins enabled. You can search and enable over four thousand coins. 
+By default, CMI usually ships with 30-odd coins enabled. You can search over four thousand coins and select which ones to enable. Remember the limitation is around 90 coins for by-the-minute updates. Increase time between crawls to index more.
 
 ### Search a coin
 To search a coin to enable, focus your attention to the top right and enter in the name of the coin. 
