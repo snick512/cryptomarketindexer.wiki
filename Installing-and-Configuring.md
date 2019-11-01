@@ -3,6 +3,8 @@ Since Cryptocurrency Market Indexer is in PHP it can be run many ways, but the e
 
 **Do not run this on a web facing machine**.
 
+If upgrading go here: [Upgrading](https://github.com/snick512/cryptomarketindexer/wiki/Upgrading-from-0.1.6-to-0.2.7)
+
 # Install / Configure
 
 ## 1. Let's download! 
