@@ -92,6 +92,16 @@ sudo mysql -u market -p market < /var/www/html/sql/coinlist.sql
 sudo mysql -u market -p market < /var/www/html/sql/exchanges.sql
 ```
 
+## 7. Setup a cron
+In a terminal run: 
+```
+crontab -e
+```
+Once in, input: 
+```
+*/1 * * * * curl "http://127.0.0.1/mdie/crawl.php"
+```
+This will tell CMI to index every minute. 
 
 ### That's it!
 
