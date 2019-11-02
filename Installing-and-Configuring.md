@@ -36,7 +36,7 @@ Disallowing remote root login is advised. Once finished, let's login:
 sudo mysql -u root -A
 ```` 
 The following commands should setup a new database and user to go with it: 
-```
+```sql
 create database market;
 create user 'market'@'localhost' IDENTIFIED BY 'a-pass-here';
 GRANT ALL PRIVILEGES on market.* to 'market'@'localhost';
