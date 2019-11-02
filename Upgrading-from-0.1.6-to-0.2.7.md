@@ -23,9 +23,8 @@ sudo mysqldump -u market -p market coinlist > coinlist_backup.sql
 ```
 This will backup your coinlist table. 
 
-Login to MySQL to delete the table: 
-```
-sudo mysql -u root -A
+Login to MySQL to delete the table. `sudo mysql -u root -A` and in the console: 
+```sql
 use market;
 drop table coinlist;
 quit;
@@ -36,13 +35,12 @@ sudo mysql -u market -p market < coinlist.sql
 ```
 
 The new coinlist should be good to go, to make sure, log back into the MySQL database:
-```
-sudo mysql -u root -A
+```sql
 use market;
 select infoimage from coinlist where slug="dogecash";
 ```
 Should return: 
-```
+```sql
 +--------------+
 | infoimage    |
 +--------------+
