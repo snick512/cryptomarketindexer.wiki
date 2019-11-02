@@ -5,6 +5,7 @@ The project started to keep historical records of market data so it could be pri
 
 ## Links
 * [Installing and Configuring](https://github.com/snick512/cryptomarketindexer/wiki/Installing-and-Configuring)
+* [Upgrading](https://github.com/snick512/cryptomarketindexer/wiki/Upgrading-from-0.1.6-to-0.2.7)
 * [Adding/Removing coins](https://github.com/snick512/cryptomarketindexer/wiki/Portfolio)
 
 ## If you find an inactive coin
