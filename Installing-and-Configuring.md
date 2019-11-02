@@ -21,7 +21,7 @@ Change the path accordingly.
 ## 2. Download requirements
 ```
 sudo apt install apache2
-sudo apt install php libapache2-mod-php
+sudo apt install php php-curl libapache2-mod-php
 sudo apt install mysql-server
 ```
 ## 3. Configuring MySQL 
