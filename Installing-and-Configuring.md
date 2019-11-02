@@ -15,7 +15,7 @@ From this point, you can move the files over to /var/www/html by:
 ```
 cd /var/www/html
 sudo cp -Ru /home/your-username/cryptomarketindexer/* .
-sudo chown www-data:www-data -R
+sudo chown www-data:www-data -R *
 ```
 Change the path accordingly. 
 
