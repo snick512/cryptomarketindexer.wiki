@@ -23,3 +23,5 @@ From here, you should be able to hit "Enable"
 Head back to "Home" to see the new coin list or wait on the direct History page to see it start producing results. 
 
 If the crawler has yet to create a table for it, you may have to wait a few more minutes. 
+
+For direct coinlist table manipulation [visit here](https://github.com/snick512/cryptomarketindexer/wiki/Manipuatling-Coinlist-table).
