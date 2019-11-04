@@ -41,7 +41,7 @@ So if you would want to add a coin, the direct query would be:
 ```sql
 insert into coinlist (name, slug, exchange, crawl) VALUES ("Some Thing", "some-thing", "the_exchange", "1");
 ```
-The rest of the fields are able to be NULL, so they're mostly irrelevant at this time. `setsetim.php` is responsible for handling the rest. Keep in mind, the exchange must already be in `exchanges.sql` for CMI to make sense of it when it attempts to display it on the website. 
+The rest of the fields are able to be NULL, so they're mostly irrelevant at this time. `setsim.php` is responsible for handling the rest. Keep in mind, the exchange must already be in `exchanges.sql` for CMI to make sense of it when it attempts to display it on the website. 
 
 If all is well:
 ```sql
