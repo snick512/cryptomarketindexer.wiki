@@ -8,6 +8,7 @@ The project started to keep historical records of market data so it could be pri
 * [Upgrading](https://github.com/snick512/cryptomarketindexer/wiki/Upgrading-from-0.1.6-to-0.2.7)
 * [Portfolio](https://github.com/snick512/cryptomarketindexer/wiki/Portfolio)
 * [Adding/Removing coins](https://github.com/snick512/cryptomarketindexer/wiki/Manipuatling-Coinlist-table)
+* [Set Simulator](https://github.com/snick512/cryptomarketindexer/wiki/Set-Simulator)
 
 ## If you find an inactive coin
 Initially I was able to remove around 1,200 or so "inactive" coins from coinlist.sql. That's not going to be the end of that - So if you do find any dead coins, use the Issues tracker to report them. 
