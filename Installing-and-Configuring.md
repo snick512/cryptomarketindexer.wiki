@@ -72,14 +72,11 @@ $username = "";
 $password = "";
 $dbname = "";
 ```
-In `meekdrodb.php`:
+In `meekdrodb.php` towards the bottom:
 ```php
-  public static $dbName = '';
-  public static $user = '';
-  public static $password = '';
-  public static $host = '127.0.0.1';
-  public static $port = null;
-  public static $encoding = 'latin1';
+DB::$user = '';
+DB::$password = '';
+DB::$dbName = '';
 ```
 
 Replace each field with the MySQL details created above. 
