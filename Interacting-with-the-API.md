@@ -15,7 +15,7 @@ $ curl "https://cmi.urcpu.com/api/?a=price&coin=dogecash" | json_pp
    "price_usd" : "0.130567"
 }
 ```
-Here are two quick ways to access the API using short, simple snippets. If you'd like to contribute extra languages, please do so!
+Here are three quick ways to access the API using short, simple snippets. If you'd like to contribute extra languages, please do so!
 
 ## In PHP
 
