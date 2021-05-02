@@ -1,4 +1,6 @@
-At this time CMI has a basic API to retrieve the price of a coin. There are few restrictions to using this - or you may also use your local instance. Here are basic examples. `https://cmi.urcpu.com/api/?a=price&coin=dogecash`. JSON output (_json_pp_ to make it pretty): 
+At this time CMI has a basic API to retrieve the price of a coin. There are few restrictions to using this - or you may also use your local instance.
+
+`https://cmi.urcpu.com/api/?a=price&coin=dogecash`. JSON output (_json_pp_ to make it pretty): 
 
 ```json
 $ curl "https://cmi.urcpu.com/api/?a=price&coin=dogecash" | json_pp
