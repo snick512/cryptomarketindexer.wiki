@@ -15,7 +15,7 @@ $ curl "https://cmi.urcpu.com/api/?a=price&coin=dogecash" | json_pp
    "price_usd" : "0.130567"
 }
 ```
-Here are three quick ways to access the API using short, simple snippets. If you'd like to contribute extra languages, please do so!
+Here are four quick ways to access the API using short, simple snippets. If you'd like to contribute extra languages, please do so!
 
 ## In PHP
 
@@ -87,6 +87,18 @@ $cmi.coin_pair
 $cmi.'24h_volume'
 $cmi.at_time
 ```
+## In Python
+_- joe_land_
+```python
+import requests
+data = requests.get("https://cmi.urcpu.com/api/?a=price&coin=dogecash")
+print(data.json())
+```
+Used as:
+```python
+data.json()['name']
+```
+
 
 `/api/` is accessing a local database to display content as real-time as it can get, no caching is used yet. 
 
