@@ -1,5 +1,9 @@
 At this time CMI has a basic API to retrieve the price of a coin. There are few restrictions to using this - or you may also use your local instance.
 
+`/api/` is accessing a local database to display content as real-time as it can get, no caching is used yet. 
+
+`price` is also all for now. More may be added later such as timeframe searching.
+
 `https://cmi.urcpu.com/api/?a=price&coin=dogecash`. JSON output (_json_pp_ to make it pretty): 
 
 ```json
@@ -98,8 +102,3 @@ Used as:
 ```python
 data.json()['name']
 ```
-
-
-`/api/` is accessing a local database to display content as real-time as it can get, no caching is used yet. 
-
-`price` is also all for now. More may be added later such as timeframe searching.
